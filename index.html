@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centro Pokémon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header> 
+        <a href="index.html" class="logo">
+            <img src="titulo 1.png" alt="Centro Pokémon" width="500" height="300">
+        </a>
+
+        <nav>
+            <ul>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#galeria">Galeria</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#consulta">Marcar Consulta</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="conteudo">
+            <div class="texto">
+                <h2>Bem-vindo ao Centro POKéMON – Onde cada POKéMON encontra cuidado e atenção</h2>
+                <div class="caixatexto">
+                    <p>Bem-vindo ao Centro POKéMON, um espaço dedicado à saúde e bem-estar dos seus companheiros POKéMON. Nossa equipe de profissionais especializados oferece atendimento de alta qualidade, utilizando tecnologia avançada e técnicas seguras para garantir o cuidado integral de cada POKéMON. Aqui, priorizamos a recuperação, prevenção e acompanhamento contínuo, assegurando que seus parceiros estejam sempre prontos para novas aventuras.</p>
+                </div>
+            </div>
+
+            <div class="imagem">
+                <img src="hemillypixel.png" alt="imagem centro pokemon" width="450">
+            </div>
+        </section>
+
+        <section id="servicos">
+            <h2>Nossos Serviços:</h2>
+            <div class="cards">
+                <ul>
+                    <li><a href="#consulta">Atendimento médico POKéMON <img src="chnasey atendimento.png" alt="" width="100" height="100"></a></li>
+                    <li><a href="#consulta">Tratamento de emergências <img src="emergencia.png" alt="" width="100" height="100"></a></li>
+                    <li><a href="#consulta">Recuperação de Energia <img src="energia.png" alt="" width="100" height="100"></a></li>
+                    <li><a href="#consulta">Vacinação e Prevenção <img src="injecao.png" alt="" width="100" height="100"></a></li>
+                    <li><a href="#consulta">Aconselhamento de Treinadores <img src="aconselhamento.png" alt="" width="100" height="100"></a></li>
+                    <li><a href="#consulta">Reabilitação & Fisioterapia Pokémon <img src="fisio.png" alt="" width="100" height="100"></a></li>
+                    <li><a href="#consulta">Check-up de Pokébolas <img src="check.png" alt="" width="100" height="100"></a></li>
+                    <li><a href="#consulta">Área de Socialização Pokémon <img src="socialização.png" alt="" width="100" height="100"></a></li>
+                </ul>
+            </div>
+        </section>
+
+        <h2 id="consulta">Marcar Consulta:</h2>
+        <section id="checkin">
+            <form id="form-checkin">
+                <label for="pokemon">Pokémon</label>
+                <input type="text" id="pokemon" name="pokemon" placeholder="Pikachu" required>
+
+                <label for="level">Nível</label>
+                <input type="number" id="level" name="level" min="1" max="100" placeholder="1–100" required>
+
+                <label for="data">Data</label>
+                <input type="date" id="data" name="data" required>
+
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="treinador@exemplo.com" required>
+
+                <label for="servico">Tipo de consulta</label>
+                <select id="servico" name="servico" required>
+                    <option value="">Selecione</option>
+                    <option value="atendimento">Atendimento médico POKéMON</option>
+                    <option value="emergencias">Tratamento de emergências</option>
+                    <option value="recuperacao">Recuperação de Energia</option>
+                    <option value="vacinacao">Vacinação e Prevenção</option>
+                    <option value="aconselhamento">Aconselhamento de Treinadores</option>
+                    <option value="reabilitacao">Reabilitação & Fisioterapia Pokémon</option>
+                    <option value="checkup">Check-up de Pokébolas</option>
+                    <option value="socializacao">Área de Socialização Pokémon</option>
+                </select>
+
+                <button type="submit">Enviar</button>
+            </form>
+
+            <p id="msg" aria-live="polite"></p>
+
+            <div class="imagem">
+                <img src="consulta pixel.png" alt="" width="1100" height="700">
+            </div>
+        </section>
+
+        
+        <section id="galeria" class="galeria-container">
+            <div class="galeria-texto">
+                <h2>Galeria:</h2>
+                <h3>Bem-vindo à nossa Galeria!</h3>
+                <div class="caixatexto">
+                    <p>Aqui você encontra os momentos mais especiais do nosso Centro Pokémon. Explore imagens que mostram desde o acolhimento de treinadores e seus parceiros, até os bastidores de nossos serviços de saúde e recuperação. Cada registro representa nossa dedicação em oferecer cuidados de qualidade, tecnologia avançada e um ambiente seguro para todos os Pokémon.</p>
+                    <p>Veja como transformamos cada visita em uma experiência única, cheia de carinho, amizade e histórias inesquecíveis!</p>
+                </div>
+            </div>
+
+            <div class="imagem">
+                <img src="galeria pixel.png" alt="Galeria do Centro Pokémon" width="600" height="700">
+            </div>
+        </section>
+
+       <section id="sobre">
+    <div class="sobre-container">
+        <h2>Sobre Nós</h2>
+        <div class="caixatexto">
+            <p>Bem-vindo ao Centro Pokémon [Nome da sua clínica]! Nossa missão é cuidar da saúde e do bem-estar de todos os Pokémon, oferecendo atendimento de qualidade, tecnologia de ponta e muito carinho.</p>
+            <p>Aqui, cada treinador e seu parceiro recebem um atendimento especial, desde cuidados preventivos até tratamentos avançados para recuperação completa. Nossa equipe dedicada está sempre pronta para garantir que seus Pokémon estejam fortes, felizes e prontos para qualquer desafio.</p>
+            <p>Seja para um simples check-up, uma recuperação após batalhas ou orientações sobre cuidados diários, estamos aqui para você e seus Pokémon!</p>
+            <p><strong>Porque eles merecem o melhor.</strong></p>
+        </div>
+
+
+        <img id="imagemsobre" src="final da pagina.png" alt="" width="100%">
+    </div>
+</section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Centro Pokémon. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
